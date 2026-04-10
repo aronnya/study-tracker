@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>UCD Study Tracker</h1>
+    <p class="subtitle">Track your study sessions by module</p>
+
+    <div class="card">
+      <h2>Add Study Session</h2>
+      <form id="study-form">
+        <input type="text" id="moduleName" placeholder="Module name (e.g. COMP20250)" required />
+        <input type="number" id="hoursStudied" placeholder="Hours studied" min="0.5" step="0.5" required />
+        <input type="date" id="studyDate" required />
+        <button type="submit">Add Session</button>
+      </form>
+      <p id="message"></p>
+    </div>
+
+    <div class="card">
+      <h2>Total Hours Studied</h2>
+      <p id="total-hours">0</p>
+    </div>
+
+    <div class="card">
+  <h2>All Sessions</h2>
+  <input type="text" id="filterModule" placeholder="Filter by module (e.g. COMP20250)" />
+  <div id="sessions-list"></div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
